@@ -2,6 +2,9 @@
 
 A custom 3D-printable enclosure designed for building a portable external monitor using a salvaged **iPad 2 9.7-inch LCD panel** and an **AliExpress HDMI/eDP/LVDS driver board (scaler)**.
 
+<img width="951" height="782" alt="assembly" src="https://github.com/user-attachments/assets/9da5367d-7c26-4290-8e45-1430d030fede" />
+
+
 Modeled from scratch in **FreeCAD 26.3.0**.
 
 ---
