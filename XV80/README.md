@@ -4,6 +4,8 @@ An open-source, 3D-printable replacement headlight washer nozzle cover cap for t
 
 This model was designed from scratch to address the fragile nature of the factory clips, which tend to crack and blow off at high speeds during washer activation.
 
+<img width="1057" height="660" alt="85353-33080 model" src="https://github.com/user-attachments/assets/75b4739b-6926-425c-87b3-b7ba4926bf68" />
+
 ## Part Information
 * **Original Part Compatibility:** Matches OEM Part Number `85353-33080` (Right / Passenger side).
 * **Left/Driver Side (`85354-33080`):** Simply **mirror** the model along the appropriate axis in your slicer (Bambu Studio, PrusaSlicer, Cura, etc.).
@@ -26,4 +28,4 @@ This project is licensed under the **Creative Commons Attribution-NonCommercial 
 ---
 
 ## Disclaimer
-This project is an independent open-source development and is not affiliated with, authorized, maintained, or endorsed by Toyota Motor Corporation. All product and company names are trademarks™ or registered® trademarks of their respective holders. Use of them does not imply any affiliation with or endorsement by them.
+This project is an independent open-source development and is not affiliated with, authorized, maintained, or endorsed by Toyota Motor Corporation. All product and company names are trademarksâ„¢ or registeredÂ® trademarks of their respective holders. Use of them does not imply any affiliation with or endorsement by them.
