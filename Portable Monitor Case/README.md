@@ -31,7 +31,7 @@ To complete this build, you will need the following components:
 | **Driver Board (Scaler)** | AliExpress LVDS Controller Board for iPad 2 (HDMI + Audio / DC 12V) | 1 |
 | **OSD Button Board** | 5-button control strip (usually included with the scaler kit) | 1 |
 | **Power Supply** | 12V 2A DC power adapter (5.5mm × 2.1mm barrel jack) | 1 |
-| **Fasteners** | M2.5 or M3 heat-set inserts and machine screws *(adjust per model)* | ~8–12 |
+| **Fasteners** | M2.5 or M3 heat-set inserts and machine screws *(adjust per model)* | ~20 |
 | **Insulation Tape** | Kapton or electrical tape (to insulate the back of the LCD from PCB contacts) | 1 roll |
 
 ---
