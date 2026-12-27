@@ -1,6 +1,6 @@
 # Амфитон 25У-002С — 3D Printed Replacement Parts
 
-A collection of custom 3D-printable replacement parts designed for the vintage Soviet stereo integrated amplifier **Амфитон 25У-002С** (Amphiton 25U-002S). All models were designed from scratch in **FreeCAD 26.3.0**.
+A collection of custom 3D-printable replacement parts designed for the vintage soviet stereo integrated amplifier **Амфитон 25У-002С** (Amphiton 25U-002S). All models were designed from scratch in **FreeCAD 26.3.0**.
 
 ## Compatibility
 
