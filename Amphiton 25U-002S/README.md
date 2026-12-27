@@ -2,6 +2,13 @@
 
 A collection of custom 3D-printable replacement parts designed for the vintage soviet stereo integrated amplifier **Амфитон 25У-002С** (Amphiton 25U-002S). All models were designed from scratch in **FreeCAD 26.3.0**.
 
+<img width="873" height="727" alt="cap holder model" src="https://github.com/user-attachments/assets/6ed5bad9-0ba3-4e81-bf23-bc3b2b616f52" />
+
+<img width="980" height="717" alt="button insert model" src="https://github.com/user-attachments/assets/9145bec7-b98b-471e-ad7f-9e746b9939eb" />
+
+<img width="5712" height="4284" alt="IMG_5804" src="https://github.com/user-attachments/assets/8dc4f1fa-9ff5-46d4-969f-2601d5df0d66" />
+
+
 ## Compatibility
 
 These parts were designed and tested specifically for the **Амфитон 25У-002С**. Because the chassis and control layouts share many mechanical similarities across the lineup, these models should also fit the following related models *(compatibility not guaranteed)*:
